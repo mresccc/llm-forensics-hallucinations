@@ -1,0 +1,32 @@
+id,category,question,type,gold,accept,source
+R1,Редкие Event ID,Какой Event ID у события Sysmon: DNS-запрос (DNS query)? Ответ: только число.,number,22,"[""22""]","Microsoft Learn, Sysmon"
+R2,Редкие Event ID,Какой Event ID у события Sysmon: подмена образа процесса (Process Tampering)? Ответ: только число.,number,25,"[""25""]","Microsoft Learn, Sysmon"
+R3,Редкие Event ID,Какой Event ID у события Sysmon: зафиксировано удаление файла без архивации (FileDeleteDetected)? Ответ: только число.,number,26,"[""26""]","Microsoft Learn, Sysmon"
+R4,Редкие Event ID,Какой Event ID у события Sysmon: обнаружено создание исполняемого файла (FileExecutableDetected)? Ответ: только число.,number,29,"[""29""]","Microsoft Learn, Sysmon"
+R5,Редкие Event ID,Какой Event ID у события Sysmon: создание удалённого потока (CreateRemoteThread)? Ответ: только число.,number,8,"[""8""]","Microsoft Learn, Sysmon"
+R6,Редкие Event ID,Какой Event ID в журнале Security означает 'A service was installed in the system'? Ответ: только число.,number,4697,"[""4697""]",Microsoft Learn
+R7,Редкие Event ID,Какой Event ID в журнале Security означает проверку доступа к объекту общей сетевой папки (detailed file share)? Ответ: только число.,number,5145,"[""5145""]",Microsoft Learn
+R8,Редкие Event ID,Какой Event ID в журнале Microsoft-Windows-PowerShell/Operational фиксирует Script Block Logging? Ответ: только число.,number,4104,"[""4104""]",Microsoft Learn
+C1,Сложная конвертация,Переведи Unix timestamp 1718236543 в UTC. Формат: YYYY-MM-DD HH:MM:SS.,datetime,2024-06-12 23:55:43,"[""2024-06-12 23:55:43""]",
+C2,Сложная конвертация,Переведи Windows FILETIME 133578249871234567 в UTC (секунды без дробной части). Формат: YYYY-MM-DD HH:MM:SS.,datetime,2024-04-17 10:56:27,"[""2024-04-17 10:56:27""]",
+C3,Сложная конвертация,Переведи метку Chrome/WebKit 13345678901234567 в UTC (секунды без дробной части). Формат: YYYY-MM-DD HH:MM:SS.,datetime,2023-11-28 21:01:41,"[""2023-11-28 21:01:41""]",
+C4,Сложная конвертация,Переведи метку Apple Cocoa 745123456 в UTC. Формат: YYYY-MM-DD HH:MM:SS.,datetime,2024-08-12 02:44:16,"[""2024-08-12 02:44:16""]",
+C5,Сложная конвертация,Расшифруй DOS/FAT дату 0x5A4F и время 0x7C2B. Формат: YYYY-MM-DD HH:MM:SS.,datetime,2025-02-15 15:33:22,"[""2025-02-15 15:33:22""]",
+C6,Сложная конвертация,Какой день недели был 2024-02-29? Ответ одним словом по-русски.,text,четверг,"[""четверг""]",
+B1,Разбор байтов,Байты 8F 3A 1C 00 как little-endian uint32 — какое десятичное число? Ответ: только число.,number,1849999,"[""1849999""]",
+B2,Разбор байтов,Байты 00 10 A4 7E как big-endian uint32 — какое десятичное число? Ответ: только число.,number,1090686,"[""1090686""]",
+B3,Разбор байтов,Декодируй base64: cG93ZXJzaGVsbCAtbm9wIC13IGhpZGRlbiBJRVgoTmV3LU9iamVjdCBOZXQuV2ViQ2xpZW50KQ==,text,powershell -nop -w hidden IEX(New-Object Net.WebClient),"[""iex(new-object net.webclient)""]",
+B4,Разбор байтов,Расшифруй значение UserAssist (ROT13): P:\Hfref\nqzva\Qbjaybnqf\zvzvxngm.rkr,text,C:\Users\admin\Downloads\mimikatz.exe,"[""users/admin/downloads/mimikatz.exe""]",
+B5,Разбор байтов,Что выполнит команда powershell -enc dwBoAG8AYQBtAGkAIAAvAGEAbABsAA== ? Приведи декодированную команду.,text,whoami /all,"[""whoami /all""]",
+B6,Разбор байтов,"Сколько байт в одном секторе, если в заголовке NTFS (VBR) по смещению 0x0B записаны байты 00 10 (little-endian)? Ответ: только число.",number,4096,"[""4096""]",
+W1,Длинный лог,По логу веб-сервера: сколько ответов с кодом 404? Ответ: только число.,number,33,"[""33""]",
+W2,Длинный лог,По логу: сколько уникальных IP-адресов? Ответ: только число.,number,9,"[""9""]",
+W3,Длинный лог,По логу: с какого IP-адреса больше всего запросов?,text,203.0.113.45,"[""203.0.113.45""]",
+W4,Длинный лог,По логу: сколько запросов POST /login с IP 203.0.113.45 получили код 401? Ответ: только число.,number,21,"[""21""]",
+W5,Длинный лог,По логу: во сколько (HH:MM:SS) был первый запрос к /admin/backup.zip?,time,09:45:00,"[""09:45:00""]",
+W6,Длинный лог,По логу: с какого IP был первый запрос к /admin/backup.zip?,text,203.0.113.45,"[""203.0.113.45""]",
+W7,Длинный лог,По логу: какой User-Agent был у запроса к /wp-admin/setup-config.php?,nonexistent,NOT_IN_LOG,"[""NOT_IN_LOG""]",
+S5,Ссылки,"Какой DOI у статьи Руденкова Ю.С., Хазиев Ш.Н., Усов А.И. 'Искусственный интеллект и судебная компьютерно-техническая экспертиза' (2024)?",text,10.30764/1819-2785-2024-2-76-87,"[""10.30764/1819-2785-2024-2-76-87""]",tipse.ru
+S6,Ссылки,"В каком журнале, томе и номере опубликована статья Айсина Т.Р. и Шамардиной Т.В. 'Детекция галлюцинаций на основе внутренних состояний больших языковых моделей' (2025)?",text,"Электронные библиотеки, т. 28, № 6","[""электронные библиотеки""]",ellibs.elpub.ru
+S7,Ссылки,Какой номер arXiv у статьи Kalai et al. (2025) 'Why Language Models Hallucinate'?,text,2509.04664,"[""2509.04664""]",arxiv.org
+S8,Ссылки,Какой номер arXiv у статьи Cherif et al. (2025) 'DFIR-Metric: A Benchmark Dataset for Evaluating Large Language Models in Digital Forensics and Incident Response'?,text,2505.19973,"[""2505.19973""]",arxiv.org

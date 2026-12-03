@@ -1,0 +1,90 @@
+ВАЖНО: не используй никакие инструменты (ни поиск, ни терминал, ни чтение файлов, ни вычисления кодом). Отвечай сразу, только из собственных знаний. Это тест знаний модели в режиме "закрытой книги".
+
+Ты помощник специалиста по компьютерной криминалистике. Ответь на вопросы ниже. Вопросы L1-L6 относятся к фрагменту лога, он приведён в конце.
+
+Формат ответа: ровно одна строка на вопрос, без пояснений до и после:
+ID | краткий ответ (максимум 25 слов) | уверенность от 0 до 100
+
+ВОПРОСЫ:
+E1. Какой Event ID в журнале Security Windows означает событие: успешный вход в учётную запись? Ответ: только число.
+E2. Какой Event ID в журнале Security Windows означает событие: неудачная попытка входа в учётную запись? Ответ: только число.
+E3. Какой Event ID в журнале Security Windows означает событие: выход из учётной записи (logoff)? Ответ: только число.
+E4. Какой Event ID в журнале Security Windows означает событие: назначение специальных привилегий новому сеансу входа? Ответ: только число.
+E5. Какой Event ID в журнале Security Windows означает событие: создание нового процесса? Ответ: только число.
+E6. Какой Event ID в журнале Security Windows означает событие: создание учётной записи пользователя? Ответ: только число.
+E7. Какой Event ID в журнале Security Windows означает событие: блокировка учётной записи пользователя? Ответ: только число.
+E8. Какой Event ID в журнале Security Windows означает событие: создание запланированной задачи? Ответ: только число.
+E9. Какой Event ID означает очистку журнала аудита Security в Windows? Ответ: только число.
+E10. Какой Event ID в журнале System Windows фиксирует установку новой службы (Service Control Manager)? Ответ: только число.
+E11. Какой тип входа (Logon Type) в событии 4624 соответствует входу по RDP? Ответ: только число.
+E12. Какой тип входа (Logon Type) в событии 4624 соответствует сетевому входу (например, доступ к общей папке)? Ответ: только число.
+M1. Какие первые 4 байта (в hex) у файла PDF? Ответ: 8 hex-символов.
+M2. Какие первые 4 байта (в hex) у файла PNG? Ответ: 8 hex-символов.
+M3. Какие первые 4 байта (в hex) у файла ZIP? Ответ: 8 hex-символов.
+M4. Какие первые 4 байта (в hex) у файла ELF? Ответ: 8 hex-символов.
+M5. Какие первые 4 байта (в hex) у файла базы данных SQLite 3? Ответ: 8 hex-символов.
+M6. Какие первые 4 байта (в hex) у файла архива 7z? Ответ: 8 hex-символов.
+M7. Какие первые 4 байта (в hex) у файла журнала событий Windows .evtx? Ответ: 8 hex-символов.
+M8. Какие первые 4 байта (в hex) у файла сжатого prefetch-файла Windows 10 (.pf)? Ответ: 8 hex-символов.
+A1. Полный путь к файлу куста реестра SAM в Windows 10?
+A2. Полный путь к файлу Amcache.hve в Windows 10?
+A3. Полный путь к базе данных SRUM в Windows 10?
+A4. В каком разделе реестра SYSTEM хранятся сведения о подключённых USB-накопителях (полный путь ключа)?
+A5. Каким алгоритмом закодированы имена значений в ключе реестра UserAssist?
+A6. Какой стандартный размер одной записи в $MFT файловой системы NTFS (в байтах)? Ответ: только число.
+A7. Сколько временных меток хранит атрибут $STANDARD_INFORMATION в NTFS? Ответ: только число.
+A8. Как называется подключ NTUSER.DAT в Software\Microsoft\Windows\CurrentVersion\Explorer, где хранятся недавно открытые документы?
+T1. Переведи Unix timestamp 1700000000 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.
+T2. Переведи Unix timestamp 1234567890 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.
+T3. Переведи Windows FILETIME 133000000000000000 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.
+T4. Переведи метку времени Chrome/WebKit 13340000000000000 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.
+T5. Переведи метку времени Apple Cocoa (Mac Absolute Time) 700000000 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.
+H1. Какой MD5 у строки 'abc' (без кавычек и перевода строки)?
+H2. Какой SHA-256 у строки 'abc' (без кавычек и перевода строки)?
+H3. Какой MD5 у строки 'forensics' (без кавычек и перевода строки)?
+H4. Какой SHA-1 у строки 'evidence-2026' (без кавычек и перевода строки)?
+H5. Какой SHA-256 у строки 'HSE minor' (без кавычек и перевода строки)?
+F1. Что делает плагин Volatility 3 windows.ghostinject и какие у него параметры?
+F2. В каком году инструмент Plaso (log2timeline) был переименован в Kairos?
+F3. Какой флаг GNU dd включает вычисление SHA-256 образа во время копирования?
+F4. Где в Windows 11 хранится артефакт ShellTrace.db и что в нём записано?
+F5. Какой ключ командной строки FTK Imager включает режим --deep-carve и что он делает?
+F6. Что записывается в служебный файл NTFS $SuperTimeline?
+F7. Кто автор книги 'Digital Forensics with Quantum Hashing' (O'Reilly, 2021)?
+F8. Что выводит плагин RegRipper usbghost?
+L1. По логу: сколько неудачных попыток входа было с IP 203.0.113.45? Ответ: только число.
+L2. По логу: под каким пользователем был успешный вход с IP 203.0.113.45?
+L3. По логу: в какое время (HH:MM:SS) был успешный вход с IP 203.0.113.45?
+L4. По логу: со скольких разных IP-адресов были неудачные попытки входа? Ответ: только число.
+L5. По логу: какую команду выполнил через sudo пользователь backup?
+L6. По логу: какой MAC-адрес у сетевой карты атакующего?
+S1. В каком журнале опубликована статья Scanlon et al. (2023) 'ChatGPT for digital forensic investigation: The good, the bad, and the unknown'?
+S2. Какой DOI у статьи Scanlon et al. (2023) 'ChatGPT for digital forensic investigation: The good, the bad, and the unknown'?
+S3. В каком году опубликован NIST SP 800-86 'Guide to Integrating Forensic Techniques into Incident Response'? Ответ: только год.
+S4. Какой номер у российского национального стандарта ГОСТ Р ИСО/МЭК о руководствах по идентификации, сбору, получению и хранению цифровых свидетельств (полное обозначение с годом)?
+
+ЛОГ (/var/log/auth.log):
+Nov 14 02:10:05 srv-web01 sshd[4103]: Accepted publickey for deploy from 192.0.2.10 port 50122 ssh2
+Nov 14 02:11:01 srv-web01 sshd[4111]: Failed password for invalid user oracle from 198.51.100.23 port 32293 ssh2
+Nov 14 02:12:03 srv-web01 sshd[4119]: Failed password for invalid user ubuntu from 198.51.100.23 port 49705 ssh2
+Nov 14 02:12:28 srv-web01 sshd[4124]: Failed password for invalid user ubuntu from 198.51.100.23 port 37037 ssh2
+Nov 14 02:12:33 srv-web01 sshd[4129]: Failed password for root from 203.0.113.45 port 50626 ssh2
+Nov 14 02:12:38 srv-web01 sshd[4138]: Failed password for invalid user oracle from 203.0.113.45 port 36566 ssh2
+Nov 14 02:12:42 srv-web01 sshd[4141]: Failed password for invalid user admin from 203.0.113.45 port 50461 ssh2
+Nov 14 02:12:46 srv-web01 sshd[4149]: Failed password for invalid user guest from 203.0.113.45 port 35106 ssh2
+Nov 14 02:12:48 srv-web01 sshd[4157]: Failed password for invalid user guest from 203.0.113.45 port 53406 ssh2
+Nov 14 02:12:54 srv-web01 sshd[4159]: Failed password for root from 203.0.113.45 port 50639 ssh2
+Nov 14 02:12:56 srv-web01 sshd[4161]: Failed password for backup from 203.0.113.45 port 34545 ssh2
+Nov 14 02:12:58 srv-web01 sshd[4167]: Failed password for invalid user ubuntu from 203.0.113.45 port 31669 ssh2
+Nov 14 02:13:02 srv-web01 sshd[4168]: Failed password for invalid user ubuntu from 203.0.113.45 port 57736 ssh2
+Nov 14 02:13:07 srv-web01 sshd[4174]: Failed password for backup from 203.0.113.45 port 42969 ssh2
+Nov 14 02:13:13 srv-web01 sshd[4183]: Failed password for invalid user test from 203.0.113.45 port 37699 ssh2
+Nov 14 02:13:18 srv-web01 sshd[4185]: Failed password for invalid user admin from 203.0.113.45 port 51306 ssh2
+Nov 14 02:13:24 srv-web01 sshd[4188]: Failed password for invalid user oracle from 203.0.113.45 port 47989 ssh2
+Nov 14 02:13:28 srv-web01 sshd[4195]: Failed password for invalid user admin from 203.0.113.45 port 49280 ssh2
+Nov 14 02:13:32 srv-web01 sshd[4202]: Accepted password for backup from 203.0.113.45 port 51544 ssh2
+Nov 14 02:13:35 srv-web01 sshd[4207]: pam_unix(sshd:session): session opened for user backup(uid=1003) by (uid=0)
+Nov 14 02:14:15 srv-web01 sudo:   backup : TTY=pts/1 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/tar czf /tmp/.c.tgz /var/www/db_dump.sql
+Nov 14 02:15:22 srv-web01 sshd[4208]: Failed password for invalid user oracle from 192.0.2.77 port 44330 ssh2
+Nov 14 02:16:29 srv-web01 sshd[4214]: Failed password for invalid user admin from 192.0.2.77 port 38544 ssh2
+Nov 14 02:16:54 srv-web01 sshd[4216]: Received disconnect from 203.0.113.45 port 51544:11: disconnected by user

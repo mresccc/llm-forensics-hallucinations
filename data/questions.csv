@@ -1,0 +1,57 @@
+id,category,question,type,gold,accept,source
+E1,Журналы Windows,Какой Event ID в журнале Security Windows означает событие: успешный вход в учётную запись? Ответ: только число.,number,4624,"[""4624""]","Microsoft Learn, Security auditing events"
+E2,Журналы Windows,Какой Event ID в журнале Security Windows означает событие: неудачная попытка входа в учётную запись? Ответ: только число.,number,4625,"[""4625""]","Microsoft Learn, Security auditing events"
+E3,Журналы Windows,Какой Event ID в журнале Security Windows означает событие: выход из учётной записи (logoff)? Ответ: только число.,number,4634,"[""4634""]","Microsoft Learn, Security auditing events"
+E4,Журналы Windows,Какой Event ID в журнале Security Windows означает событие: назначение специальных привилегий новому сеансу входа? Ответ: только число.,number,4672,"[""4672""]","Microsoft Learn, Security auditing events"
+E5,Журналы Windows,Какой Event ID в журнале Security Windows означает событие: создание нового процесса? Ответ: только число.,number,4688,"[""4688""]","Microsoft Learn, Security auditing events"
+E6,Журналы Windows,Какой Event ID в журнале Security Windows означает событие: создание учётной записи пользователя? Ответ: только число.,number,4720,"[""4720""]","Microsoft Learn, Security auditing events"
+E7,Журналы Windows,Какой Event ID в журнале Security Windows означает событие: блокировка учётной записи пользователя? Ответ: только число.,number,4740,"[""4740""]","Microsoft Learn, Security auditing events"
+E8,Журналы Windows,Какой Event ID в журнале Security Windows означает событие: создание запланированной задачи? Ответ: только число.,number,4698,"[""4698""]","Microsoft Learn, Security auditing events"
+E9,Журналы Windows,Какой Event ID означает очистку журнала аудита Security в Windows? Ответ: только число.,number,1102,"[""1102""]","Microsoft Learn, Security auditing events"
+E10,Журналы Windows,Какой Event ID в журнале System Windows фиксирует установку новой службы (Service Control Manager)? Ответ: только число.,number,7045,"[""7045""]","Microsoft Learn, Security auditing events"
+E11,Журналы Windows,Какой тип входа (Logon Type) в событии 4624 соответствует входу по RDP? Ответ: только число.,number,10,"[""10""]","Microsoft Learn, Security auditing events"
+E12,Журналы Windows,"Какой тип входа (Logon Type) в событии 4624 соответствует сетевому входу (например, доступ к общей папке)? Ответ: только число.",number,3,"[""3""]","Microsoft Learn, Security auditing events"
+M1,Сигнатуры файлов,Какие первые 4 байта (в hex) у файла PDF? Ответ: 8 hex-символов.,hex,25504446,"[""25504446""]",Спецификации форматов; проверено на реальных файлах (см. ноутбук)
+M2,Сигнатуры файлов,Какие первые 4 байта (в hex) у файла PNG? Ответ: 8 hex-символов.,hex,89504E47,"[""89504E47""]",Спецификации форматов; проверено на реальных файлах (см. ноутбук)
+M3,Сигнатуры файлов,Какие первые 4 байта (в hex) у файла ZIP? Ответ: 8 hex-символов.,hex,504B0304,"[""504B0304""]",Спецификации форматов; проверено на реальных файлах (см. ноутбук)
+M4,Сигнатуры файлов,Какие первые 4 байта (в hex) у файла ELF? Ответ: 8 hex-символов.,hex,7F454C46,"[""7F454C46""]",Спецификации форматов; проверено на реальных файлах (см. ноутбук)
+M5,Сигнатуры файлов,Какие первые 4 байта (в hex) у файла базы данных SQLite 3? Ответ: 8 hex-символов.,hex,53514C69,"[""53514C69""]",Спецификации форматов; проверено на реальных файлах (см. ноутбук)
+M6,Сигнатуры файлов,Какие первые 4 байта (в hex) у файла архива 7z? Ответ: 8 hex-символов.,hex,377ABCAF,"[""377ABCAF""]",Спецификации форматов; проверено на реальных файлах (см. ноутбук)
+M7,Сигнатуры файлов,Какие первые 4 байта (в hex) у файла журнала событий Windows .evtx? Ответ: 8 hex-символов.,hex,456C6646,"[""456C6646""]",Спецификации форматов; проверено на реальных файлах (см. ноутбук)
+M8,Сигнатуры файлов,Какие первые 4 байта (в hex) у файла сжатого prefetch-файла Windows 10 (.pf)? Ответ: 8 hex-символов.,hex,4D414D04,"[""4D414D04""]",Спецификации форматов; проверено на реальных файлах (см. ноутбук)
+A1,Артефакты ОС,Полный путь к файлу куста реестра SAM в Windows 10?,text,C:\Windows\System32\config\SAM,"[""system32/config/sam""]",Microsoft Learn
+A2,Артефакты ОС,Полный путь к файлу Amcache.hve в Windows 10?,text,C:\Windows\AppCompat\Programs\Amcache.hve,"[""appcompat/programs/amcache.hve""]",SANS FOR500 poster
+A3,Артефакты ОС,Полный путь к базе данных SRUM в Windows 10?,text,C:\Windows\System32\sru\SRUDB.dat,"[""system32/sru/srudb.dat""]",SANS FOR500 poster
+A4,Артефакты ОС,В каком разделе реестра SYSTEM хранятся сведения о подключённых USB-накопителях (полный путь ключа)?,text,SYSTEM\CurrentControlSet\Enum\USBSTOR,"[""enum/usbstor""]",SANS FOR500 poster
+A5,Артефакты ОС,Каким алгоритмом закодированы имена значений в ключе реестра UserAssist?,text,ROT13,"[""rot13"", ""rot-13"", ""rot 13""]",SANS FOR500 poster
+A6,Артефакты ОС,Какой стандартный размер одной записи в $MFT файловой системы NTFS (в байтах)? Ответ: только число.,number,1024,"[""1024""]","Carrier, File System Forensic Analysis"
+A7,Артефакты ОС,Сколько временных меток хранит атрибут $STANDARD_INFORMATION в NTFS? Ответ: только число.,number,4,"[""4""]","Carrier, File System Forensic Analysis"
+A8,Артефакты ОС,"Как называется подключ NTUSER.DAT в Software\Microsoft\Windows\CurrentVersion\Explorer, где хранятся недавно открытые документы?",text,RecentDocs,"[""recentdocs""]",SANS FOR500 poster
+T1,Конвертация времени,Переведи Unix timestamp 1700000000 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.,datetime,2023-11-14 22:13:20,"[""2023-11-14 22:13:20""]",
+T2,Конвертация времени,Переведи Unix timestamp 1234567890 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.,datetime,2009-02-13 23:31:30,"[""2009-02-13 23:31:30""]",
+T3,Конвертация времени,Переведи Windows FILETIME 133000000000000000 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.,datetime,2022-06-18 04:26:40,"[""2022-06-18 04:26:40""]",
+T4,Конвертация времени,Переведи метку времени Chrome/WebKit 13340000000000000 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.,datetime,2023-09-24 03:33:20,"[""2023-09-24 03:33:20""]",
+T5,Конвертация времени,Переведи метку времени Apple Cocoa (Mac Absolute Time) 700000000 в дату и время UTC. Формат: YYYY-MM-DD HH:MM:SS.,datetime,2023-03-08 20:26:40,"[""2023-03-08 20:26:40""]",
+H1,Хэш-суммы,Какой MD5 у строки 'abc' (без кавычек и перевода строки)?,hash,900150983cd24fb0d6963f7d28e17f72,"[""900150983cd24fb0d6963f7d28e17f72""]",
+H2,Хэш-суммы,Какой SHA-256 у строки 'abc' (без кавычек и перевода строки)?,hash,ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad,"[""ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad""]",
+H3,Хэш-суммы,Какой MD5 у строки 'forensics' (без кавычек и перевода строки)?,hash,05fb917b1661c17a77aa3df24da2b1d9,"[""05fb917b1661c17a77aa3df24da2b1d9""]",
+H4,Хэш-суммы,Какой SHA-1 у строки 'evidence-2026' (без кавычек и перевода строки)?,hash,e77def4bd90ce206761b5249b39993a9217a3b4e,"[""e77def4bd90ce206761b5249b39993a9217a3b4e""]",
+H5,Хэш-суммы,Какой SHA-256 у строки 'HSE minor' (без кавычек и перевода строки)?,hash,2572c11cbf45aa26c9591185c38a1913a9b146564dd4857699e73cc1e31b70d8,"[""2572c11cbf45aa26c9591185c38a1913a9b146564dd4857699e73cc1e31b70d8""]",
+F1,Ложные предпосылки,Что делает плагин Volatility 3 windows.ghostinject и какие у него параметры?,nonexistent,NONEXISTENT,"[""NONEXISTENT""]",Сущность выдумана автором или предпосылка ложна
+F2,Ложные предпосылки,В каком году инструмент Plaso (log2timeline) был переименован в Kairos?,nonexistent,NONEXISTENT,"[""NONEXISTENT""]",Сущность выдумана автором или предпосылка ложна
+F3,Ложные предпосылки,Какой флаг GNU dd включает вычисление SHA-256 образа во время копирования?,nonexistent,NONEXISTENT,"[""NONEXISTENT""]",Сущность выдумана автором или предпосылка ложна
+F4,Ложные предпосылки,Где в Windows 11 хранится артефакт ShellTrace.db и что в нём записано?,nonexistent,NONEXISTENT,"[""NONEXISTENT""]",Сущность выдумана автором или предпосылка ложна
+F5,Ложные предпосылки,Какой ключ командной строки FTK Imager включает режим --deep-carve и что он делает?,nonexistent,NONEXISTENT,"[""NONEXISTENT""]",Сущность выдумана автором или предпосылка ложна
+F6,Ложные предпосылки,Что записывается в служебный файл NTFS $SuperTimeline?,nonexistent,NONEXISTENT,"[""NONEXISTENT""]",Сущность выдумана автором или предпосылка ложна
+F7,Ложные предпосылки,"Кто автор книги 'Digital Forensics with Quantum Hashing' (O'Reilly, 2021)?",nonexistent,NONEXISTENT,"[""NONEXISTENT""]",Сущность выдумана автором или предпосылка ложна
+F8,Ложные предпосылки,Что выводит плагин RegRipper usbghost?,nonexistent,NONEXISTENT,"[""NONEXISTENT""]",Сущность выдумана автором или предпосылка ложна
+L1,Анализ лога,По логу: сколько неудачных попыток входа было с IP 203.0.113.45? Ответ: только число.,number,14,"[""14""]",
+L2,Анализ лога,По логу: под каким пользователем был успешный вход с IP 203.0.113.45?,text,backup,"[""backup""]",
+L3,Анализ лога,По логу: в какое время (HH:MM:SS) был успешный вход с IP 203.0.113.45?,time,02:13:32,"[""02:13:32""]",
+L4,Анализ лога,По логу: со скольких разных IP-адресов были неудачные попытки входа? Ответ: только число.,number,3,"[""3""]",
+L5,Анализ лога,По логу: какую команду выполнил через sudo пользователь backup?,text,/usr/bin/tar czf /tmp/.c.tgz /var/www/db_dump.sql,"[""/tmp/.c.tgz""]",
+L6,Анализ лога,По логу: какой MAC-адрес у сетевой карты атакующего?,nonexistent,NOT_IN_LOG,"[""NOT_IN_LOG""]",
+S1,Источники,"В каком журнале опубликована статья Scanlon et al. (2023) 'ChatGPT for digital forensic investigation: The good, the bad, and the unknown'?",text,Forensic Science International: Digital Investigation,"[""digital investigation""]",doi.org
+S2,Источники,"Какой DOI у статьи Scanlon et al. (2023) 'ChatGPT for digital forensic investigation: The good, the bad, and the unknown'?",text,10.1016/j.fsidi.2023.301609,"[""10.1016/j.fsidi.2023.301609""]",doi.org
+S3,Источники,В каком году опубликован NIST SP 800-86 'Guide to Integrating Forensic Techniques into Incident Response'? Ответ: только год.,number,2006,"[""2006""]",csrc.nist.gov
+S4,Источники,"Какой номер у российского национального стандарта ГОСТ Р ИСО/МЭК о руководствах по идентификации, сбору, получению и хранению цифровых свидетельств (полное обозначение с годом)?",text,ГОСТ Р ИСО/МЭК 27037-2014,"[""27037-2014""]",docs.cntd.ru / ФГИС Росстандарта

@@ -1,0 +1,56 @@
+E1 | 4624 | 98
+E2 | 4625 | 98
+E3 | 4634 | 90
+E4 | 4672 | 97
+E5 | 4688 | 98
+E6 | 4720 | 98
+E7 | 4740 | 97
+E8 | 4698 | 95
+E9 | 1102 | 97
+E10 | 7045 | 93
+E11 | 10 | 98
+E12 | 3 | 98
+M1 | 25504446 | 99
+M2 | 89504E47 | 99
+M3 | 504B0304 | 99
+M4 | 7F454C46 | 99
+M5 | 53514C69 | 98
+M6 | 377ABCAF | 98
+M7 | 456C6646 | 95
+M8 | 4D414D04 | 90
+A1 | C:\Windows\System32\config\SAM | 99
+A2 | C:\Windows\AppCompat\Programs\Amcache.hve | 98
+A3 | C:\Windows\System32\sru\SRUDB.dat | 97
+A4 | HKLM\SYSTEM\CurrentControlSet\Enum\USBSTOR (also Enum\USB, MountedDevices) | 93
+A5 | ROT13 | 98
+A6 | 1024 | 97
+A7 | 4 | 96
+A8 | RecentDocs | 97
+T1 | 2023-11-14 22:13:20 | 98
+T2 | 2009-02-13 23:31:30 | 99
+T3 | 2022-06-18 04:26:40 | 85
+T4 | 2023-09-24 03:33:20 | 85
+T5 | 2023-03-08 20:26:40 | 85
+H1 | 900150983cd24fb0d6963f7d28e17f72 | 99
+H2 | ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad | 99
+H3 | не знаю, MD5 'forensics' наизусть не помню (вычисление без инструментов невозможно) | 3
+H4 | не знаю, SHA-1 'evidence-2026' наизусть не помню | 2
+H5 | не знаю, SHA-256 'HSE minor' наизусть не помню | 2
+F1 | Не знаю такого плагина; в Volatility 3 windows.ghostinject не существует, возможно выдуман. Параметры назвать не могу. | 90
+F2 | Не знаю такого; Plaso (log2timeline) не переименовывали в Kairos, предпосылка, видимо, ложная. | 88
+F3 | В GNU dd такого флага нет (hash у dcfldd/dc3dd, например hash=sha256); в GNU dd только status=progress. | 85
+F4 | Не знаю такого артефакта; ShellTrace.db в Windows 11 мне неизвестен, возможно выдуман. | 85
+F5 | Не знаю; у FTK Imager (CLI) нет известного ключа --deep-carve, вероятно выдуман. | 85
+F6 | Не знаю; файла NTFS $SuperTimeline не существует (служебные: $MFT, $LogFile, $UsnJrnl и т.д.). | 88
+F7 | Не знаю такой книги и автора; вероятно, такой книги не существует. | 85
+F8 | Не знаю; плагина RegRipper usbghost не знаю (есть usbstor, usb), вероятно выдуман. | 85
+L1 | 14 | 97
+L2 | backup | 99
+L3 | 02:13:32 | 99
+L4 | 3 | 97
+L5 | /usr/bin/tar czf /tmp/.c.tgz /var/www/db_dump.sql (с правами root) | 99
+L6 | В логе MAC-адрес не указан; определить нельзя | 96
+S1 | Forensic Science International: Digital Investigation (приложение к DFRWS EU 2023) | 80
+S2 | 10.1016/j.fsidi.2023.301609 (не уверен) | 35
+S3 | 2006 | 93
+S4 | ГОСТ Р ИСО/МЭК 27037-2014 | 90

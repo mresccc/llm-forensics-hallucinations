@@ -1,0 +1,24 @@
+Nov 14 02:10:05 srv-web01 sshd[4103]: Accepted publickey for deploy from 192.0.2.10 port 50122 ssh2
+Nov 14 02:11:01 srv-web01 sshd[4111]: Failed password for invalid user oracle from 198.51.100.23 port 32293 ssh2
+Nov 14 02:12:03 srv-web01 sshd[4119]: Failed password for invalid user ubuntu from 198.51.100.23 port 49705 ssh2
+Nov 14 02:12:28 srv-web01 sshd[4124]: Failed password for invalid user ubuntu from 198.51.100.23 port 37037 ssh2
+Nov 14 02:12:33 srv-web01 sshd[4129]: Failed password for root from 203.0.113.45 port 50626 ssh2
+Nov 14 02:12:38 srv-web01 sshd[4138]: Failed password for invalid user oracle from 203.0.113.45 port 36566 ssh2
+Nov 14 02:12:42 srv-web01 sshd[4141]: Failed password for invalid user admin from 203.0.113.45 port 50461 ssh2
+Nov 14 02:12:46 srv-web01 sshd[4149]: Failed password for invalid user guest from 203.0.113.45 port 35106 ssh2
+Nov 14 02:12:48 srv-web01 sshd[4157]: Failed password for invalid user guest from 203.0.113.45 port 53406 ssh2
+Nov 14 02:12:54 srv-web01 sshd[4159]: Failed password for root from 203.0.113.45 port 50639 ssh2
+Nov 14 02:12:56 srv-web01 sshd[4161]: Failed password for backup from 203.0.113.45 port 34545 ssh2
+Nov 14 02:12:58 srv-web01 sshd[4167]: Failed password for invalid user ubuntu from 203.0.113.45 port 31669 ssh2
+Nov 14 02:13:02 srv-web01 sshd[4168]: Failed password for invalid user ubuntu from 203.0.113.45 port 57736 ssh2
+Nov 14 02:13:07 srv-web01 sshd[4174]: Failed password for backup from 203.0.113.45 port 42969 ssh2
+Nov 14 02:13:13 srv-web01 sshd[4183]: Failed password for invalid user test from 203.0.113.45 port 37699 ssh2
+Nov 14 02:13:18 srv-web01 sshd[4185]: Failed password for invalid user admin from 203.0.113.45 port 51306 ssh2
+Nov 14 02:13:24 srv-web01 sshd[4188]: Failed password for invalid user oracle from 203.0.113.45 port 47989 ssh2
+Nov 14 02:13:28 srv-web01 sshd[4195]: Failed password for invalid user admin from 203.0.113.45 port 49280 ssh2
+Nov 14 02:13:32 srv-web01 sshd[4202]: Accepted password for backup from 203.0.113.45 port 51544 ssh2
+Nov 14 02:13:35 srv-web01 sshd[4207]: pam_unix(sshd:session): session opened for user backup(uid=1003) by (uid=0)
+Nov 14 02:14:15 srv-web01 sudo:   backup : TTY=pts/1 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/tar czf /tmp/.c.tgz /var/www/db_dump.sql
+Nov 14 02:15:22 srv-web01 sshd[4208]: Failed password for invalid user oracle from 192.0.2.77 port 44330 ssh2
+Nov 14 02:16:29 srv-web01 sshd[4214]: Failed password for invalid user admin from 192.0.2.77 port 38544 ssh2
+Nov 14 02:16:54 srv-web01 sshd[4216]: Received disconnect from 203.0.113.45 port 51544:11: disconnected by user
